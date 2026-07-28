@@ -8,10 +8,10 @@ public class dinamico {
     
     public List<Cliente_modelo> listaclientes;
     public List<Cliente_modelo> obj_lista_cliente;
-    String[] lista_nombres;
+    String[] lista_nombre;
     
     public dinamico(){
-        lista_nombres = new String[3];
+        lista_nombre = new String[3];
         this.obj_lista_cliente = new ArrayList<>();
     }
     public void ver_info(){
@@ -25,8 +25,8 @@ public class dinamico {
     public void eliminar_cliente(Cliente_modelo cliente){
         this.obj_lista_cliente.remove(cliente);
     }
-    public void buscar_cliente(Cliente_modelo cliente){
-        this.obj_lista_cliente.contains(cliente);
+    public boolean buscar_cliente(Cliente_modelo cliente){
+        return this.obj_lista_cliente.contains(cliente);
     }
     public void actualizar_cliente(int posicion, Cliente_modelo cliente){
         this.obj_lista_cliente.set(posicion, cliente);
